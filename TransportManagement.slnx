@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TransportManagement.App/TransportManagement.App.csproj" />
+  <Project Path="TransportManagement.Tests/TransportManagement.Tests.csproj" />
+</Solution>
